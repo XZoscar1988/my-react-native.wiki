@@ -1,11 +1,5 @@
 **Welcome to the my-react-native wiki!**
 
-涉及学习内容
-
-一，
-+ 基本的js知识
-+ es6语法
-+ node包管理
-
-二，
-+ react-native源码
+参考学习：
++ es6语法 [http://es6.ruanyifeng.com](http://es6.ruanyifeng.com)
++ reactnative中文网 [http://reactnative.cn](http://reactnative.cn)
